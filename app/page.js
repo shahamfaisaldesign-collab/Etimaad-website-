@@ -1,5 +1,5 @@
 import VideoHero from './components/VideoHero';
-import EtimaadImageStream from './components/etimaad-image-stream';
+import ProductAssemblyVideo from './components/ProductAssemblyVideo';
 
 export default function Home() {
   return (
@@ -7,8 +7,11 @@ export default function Home() {
       {/* ═══ HERO SECTION — Digital Payments Video ═══ */}
       <VideoHero />
 
-      {/* ═══ SOCIAL PROOF SECTION — Image Stream Corridor ═══ */}
-      <section className="relative py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+      {/* ═══ PRODUCT ASSEMBLY VIDEO ═══ */}
+      <ProductAssemblyVideo />
+
+      {/* ═══ STATS SECTION ═══ */}
+      <section className="py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
         <div className="max-w-7xl mx-auto px-6">
           {/* Section Header */}
           <div className="text-center mb-16">
@@ -25,14 +28,8 @@ export default function Home() {
             </p>
           </div>
 
-          {/* 3D Streaming Corridor */}
-          <EtimaadImageStream
-            title="What is ETIMAAD ?"
-            description="One secure platform connecting banks, fintechs, and customers across Pakistan's open banking ecosystem."
-          />
-
           {/* Stats Grid */}
-          <div className="mt-20 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div className="p-6 rounded-xl bg-white/5 border border-white/10">
               <p className="text-4xl font-bold text-blue-500">12 Mo.</p>
               <p className="text-slate-400 mt-2 text-sm">Pilot to Enterprise</p>
