@@ -1,0 +1,120 @@
+import VideoHero from './components/VideoHero';
+import EtimaadImageStream from './components/etimaad-image-stream';
+
+export default function Home() {
+  return (
+    <div className="w-full bg-slate-950">
+      {/* ═══ HERO SECTION — Digital Payments Video ═══ */}
+      <VideoHero />
+
+      {/* ═══ SOCIAL PROOF SECTION — Image Stream Corridor ═══ */}
+      <section className="relative py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+        <div className="max-w-7xl mx-auto px-6">
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <p className="text-blue-400 text-xs uppercase tracking-[0.2em] font-medium">
+              Open Banking, Built to Standard
+            </p>
+            <h2 className="mt-4 text-4xl sm:text-5xl font-light tracking-tight text-white">
+              Engineered for Pakistan's Open Banking Framework
+            </h2>
+            <p className="mt-6 text-lg text-slate-400 max-w-2xl mx-auto">
+              Etimaad is architected around the security, consent, and compliance
+              frameworks banks, FinTechs, and regulators already trust — from
+              FAPI-conformant APIs to SHAP-explainable AI.
+            </p>
+          </div>
+
+          {/* 3D Streaming Corridor */}
+          <EtimaadImageStream
+            title="Standards Etimaad Is Built On"
+            description="From FAPI-conformant security to SHAP-explainable AI, every layer of Etimaad is designed around the frameworks banks and regulators already trust."
+          />
+
+          {/* Stats Grid */}
+          <div className="mt-20 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <p className="text-4xl font-bold text-blue-500">12 Mo.</p>
+              <p className="text-slate-400 mt-2 text-sm">Pilot to Enterprise</p>
+            </div>
+            <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <p className="text-4xl font-bold text-blue-500">3</p>
+              <p className="text-slate-400 mt-2 text-sm">Pilot Branch Clusters</p>
+            </div>
+            <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <p className="text-4xl font-bold text-blue-500">10</p>
+              <p className="text-slate-400 mt-2 text-sm">Simulated ASPSP Banks</p>
+            </div>
+            <div className="p-6 rounded-xl bg-white/5 border border-white/10">
+              <p className="text-4xl font-bold text-blue-500">6</p>
+              <p className="text-slate-400 mt-2 text-sm">AI Agents in Production Loop</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ CTA SECTION ═══ */}
+      <section className="py-20 bg-gradient-to-b from-slate-950 to-slate-900">
+        <div className="max-w-3xl mx-auto text-center px-6">
+          <h2 className="text-4xl font-light text-white mb-6">
+            See Etimaad in action
+          </h2>
+          <p className="text-xl text-slate-400 mb-10">
+            Book a 30-minute demo. Talk to our team. No pressure.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="https://www.linkedin.com/company/etimaad-finanace/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium"
+            >
+              Schedule Demo
+            </a>
+            <button className="px-8 py-3 border border-blue-600 text-blue-400 rounded-lg hover:bg-blue-600/10 transition-colors text-lg font-medium">
+              Contact Sales
+            </button>
+          </div>
+          <p className="mt-8 text-slate-500 text-sm">
+            Now onboarding pilot partners under Pakistan's Open Banking Framework.
+          </p>
+        </div>
+      </section>
+
+      {/* ═══ FOOTER ═══ */}
+      <footer className="py-12 bg-slate-900 border-t border-white/10">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+              <h3 className="text-white text-xl font-bold tracking-tight">
+                Etimaad
+              </h3>
+              <p className="text-slate-500 text-sm mt-1">
+                AI-Powered Open Banking Platform
+              </p>
+            </div>
+            <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-slate-400">
+              <a href="#" className="hover:text-blue-400 transition-colors">Platform</a>
+              <a href="#" className="hover:text-blue-400 transition-colors">Security</a>
+              <a href="#" className="hover:text-blue-400 transition-colors">Developers</a>
+              <a href="#" className="hover:text-blue-400 transition-colors">Pricing</a>
+              <a
+                href="https://www.linkedin.com/company/etimaad-finanace/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-blue-400 transition-colors"
+              >
+                Contact
+              </a>
+            </div>
+          </div>
+          <div className="mt-8 pt-8 border-t border-white/5 text-center">
+            <p className="text-slate-600 text-sm">
+              © {new Date().getFullYear()} Etimaad. All rights reserved. Built for the SBP Open Banking Framework.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
