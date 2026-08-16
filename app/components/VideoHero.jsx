@@ -16,7 +16,7 @@ export default function VideoHero() {
   }, []);
 
   return (
-    <div className="relative w-full h-screen overflow-hidden bg-black">
+    <div className="relative w-full h-screen overflow-hidden bg-slate-950">
       {/* Video Background */}
       <video
         autoPlay
