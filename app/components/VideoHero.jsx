@@ -34,13 +34,7 @@ export default function VideoHero() {
       {/* Content Overlay */}
       <div className="relative w-full h-full flex flex-col items-center justify-center px-6 text-center">
         {/* Main Headline */}
-        <div
-          className="transition-all duration-500"
-          style={{
-            opacity: Math.max(1 - scrollProgress * 2, 0),
-            transform: `translateY(${scrollProgress * 20}px)`,
-          }}
-        >
+        <div>
           <h1 className="text-5xl sm:text-7xl font-light tracking-tight text-white mb-6">
             Money moves fast.
           </h1>
