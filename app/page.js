@@ -27,7 +27,7 @@ export default function Home() {
 
           {/* 3D Streaming Corridor */}
           <EtimaadImageStream
-            title="Standards Etimaad Is Built On"
+            title="What is ETIMAAD ?"
             description="From FAPI-conformant security to SHAP-explainable AI, every layer of Etimaad is designed around the frameworks banks and regulators already trust."
           />
 
