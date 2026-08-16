@@ -68,9 +68,26 @@ export default function Home() {
             >
               Schedule Demo
             </a>
-            <button className="px-8 py-3 border border-blue-600 text-blue-400 rounded-lg hover:bg-blue-600/10 transition-colors text-lg font-medium">
+            <a
+              href="tel:+923432994277"
+              className="px-8 py-3 border border-blue-600 text-blue-400 rounded-lg hover:bg-blue-600/10 transition-colors text-lg font-medium"
+            >
               Contact Sales
-            </button>
+            </a>
+          </div>
+          <div className="mt-8 flex flex-col sm:flex-row gap-6 justify-center text-sm">
+            <div>
+              <p className="text-slate-500 mb-1">Phone</p>
+              <a href="tel:+923432994277" className="text-blue-400 hover:text-blue-300 font-medium">
+                +92 343 2994277
+              </a>
+            </div>
+            <div>
+              <p className="text-slate-500 mb-1">Email</p>
+              <a href="mailto:shahamdeveops@gmail.com" className="text-blue-400 hover:text-blue-300 font-medium">
+                shahamdeveops@gmail.com
+              </a>
+            </div>
           </div>
           <p className="mt-8 text-slate-500 text-sm">
             Now onboarding pilot partners under Pakistan's Open Banking Framework.
