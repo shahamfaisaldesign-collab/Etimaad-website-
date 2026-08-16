@@ -1,4 +1,5 @@
 import './globals.css';
+import Navigation from './components/Navigation';
 
 export const metadata = {
   title: 'Etimaad — AI-Powered Open Banking Platform',
@@ -20,6 +21,7 @@ export default function RootLayout({ children }) {
         <link href="https://rsms.me/inter/inter.css" rel="stylesheet" />
       </head>
       <body className="bg-slate-950 text-white">
+        <Navigation />
         <main>{children}</main>
       </body>
     </html>

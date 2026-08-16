@@ -5,7 +5,9 @@ export default function Home() {
   return (
     <div className="w-full bg-slate-950">
       {/* ═══ HERO SECTION — Digital Payments Video ═══ */}
-      <VideoHero />
+      <div className="pt-0">
+        <VideoHero />
+      </div>
 
       {/* ═══ PRODUCT ASSEMBLY VIDEO ═══ */}
       <ProductAssemblyVideo />
@@ -108,10 +110,11 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-slate-400">
-              <a href="#" className="hover:text-blue-400 transition-colors">Platform</a>
-              <a href="#" className="hover:text-blue-400 transition-colors">Security</a>
-              <a href="#" className="hover:text-blue-400 transition-colors">Developers</a>
-              <a href="#" className="hover:text-blue-400 transition-colors">Pricing</a>
+              <a href="/platform/apis" className="hover:text-blue-400 transition-colors">Platform</a>
+              <a href="/platform/security" className="hover:text-blue-400 transition-colors">Security</a>
+              <a href="/developers" className="hover:text-blue-400 transition-colors">Developers</a>
+              <a href="/how-it-works" className="hover:text-blue-400 transition-colors">How It Works</a>
+              <a href="/company" className="hover:text-blue-400 transition-colors">Company</a>
               <a
                 href="https://www.linkedin.com/company/etimaad-finanace/"
                 target="_blank"
