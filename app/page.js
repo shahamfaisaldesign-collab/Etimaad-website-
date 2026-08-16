@@ -28,7 +28,7 @@ export default function Home() {
           {/* 3D Streaming Corridor */}
           <EtimaadImageStream
             title="What is ETIMAAD ?"
-            description="From FAPI-conformant security to SHAP-explainable AI, every layer of Etimaad is designed around the frameworks banks and regulators already trust."
+            description="One secure platform connecting banks, fintechs, and customers across Pakistan's open banking ecosystem."
           />
 
           {/* Stats Grid */}
