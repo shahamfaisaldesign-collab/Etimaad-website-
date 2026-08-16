@@ -22,6 +22,19 @@ export default function Navigation() {
     { label: 'For Customers', href: '/solutions/customers' },
   ];
 
+  const resourcesItems = [
+    { label: 'How It Works', href: '/how-it-works' },
+    { label: 'API Documentation', href: '/resources/api-docs' },
+    { label: 'Security Architecture', href: '/resources/security-arch' },
+    { label: 'Use Cases', href: '/resources/use-cases' },
+  ];
+
+  const companyItems = [
+    { label: 'About Etimaad', href: '/company' },
+    { label: 'Contact', href: '/company#contact' },
+    { label: 'Partner With Us', href: '/company#partner' },
+  ];
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur border-b border-white/5">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -72,12 +85,42 @@ export default function Navigation() {
           <Link href="/developers" className="text-slate-300 hover:text-white transition-colors">
             Developers
           </Link>
-          <Link href="/how-it-works" className="text-slate-300 hover:text-white transition-colors">
-            How It Works
-          </Link>
-          <Link href="/company" className="text-slate-300 hover:text-white transition-colors">
-            Company
-          </Link>
+
+          {/* Resources Dropdown */}
+          <div className="relative group">
+            <button className="text-slate-300 hover:text-white transition-colors py-2">
+              Resources
+            </button>
+            <div className="absolute left-0 mt-0 w-56 bg-slate-900 border border-white/10 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
+              {resourcesItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="block px-4 py-2 text-sm text-slate-300 hover:text-blue-400 hover:bg-white/5 transition-colors"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          {/* Company Dropdown */}
+          <div className="relative group">
+            <button className="text-slate-300 hover:text-white transition-colors py-2">
+              Company
+            </button>
+            <div className="absolute left-0 mt-0 w-48 bg-slate-900 border border-white/10 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
+              {companyItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="block px-4 py-2 text-sm text-slate-300 hover:text-blue-400 hover:bg-white/5 transition-colors"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
 
           {/* CTA Button */}
           <a
@@ -135,20 +178,32 @@ export default function Navigation() {
               >
                 Developers
               </Link>
-              <Link
-                href="/how-it-works"
-                className="block text-sm text-slate-300 py-2 hover:text-blue-400"
-                onClick={() => setMobileOpen(false)}
-              >
-                How It Works
-              </Link>
-              <Link
-                href="/company"
-                className="block text-sm text-slate-300 py-2 hover:text-blue-400"
-                onClick={() => setMobileOpen(false)}
-              >
-                Company
-              </Link>
+              <div>
+                <p className="text-xs uppercase tracking-widest text-blue-400 font-medium mb-2">Resources</p>
+                {resourcesItems.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="block text-sm text-slate-300 py-2 hover:text-blue-400"
+                    onClick={() => setMobileOpen(false)}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+              <div>
+                <p className="text-xs uppercase tracking-widest text-blue-400 font-medium mb-2">Company</p>
+                {companyItems.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="block text-sm text-slate-300 py-2 hover:text-blue-400"
+                    onClick={() => setMobileOpen(false)}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
         )}
