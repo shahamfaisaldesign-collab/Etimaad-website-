@@ -12,6 +12,132 @@ export default function Home() {
       {/* ═══ PRODUCT ASSEMBLY VIDEO ═══ */}
       <ProductAssemblyVideo />
 
+      {/* ═══ PLATFORM CAPABILITIES SECTION ═══ */}
+      <section className="py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+        <div className="max-w-7xl mx-auto px-6">
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <p className="text-blue-400 text-xs uppercase tracking-[0.2em] font-medium">
+              Core Platform Capabilities
+            </p>
+            <h2 className="mt-4 text-4xl sm:text-5xl font-light tracking-tight text-white">
+              What Etimaad Delivers
+            </h2>
+            <p className="mt-6 text-lg text-slate-400 max-w-2xl mx-auto">
+              Five foundational capabilities that power secure, intelligent financial connectivity.
+            </p>
+          </div>
+
+          {/* Capability Cards Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+            {/* Card 1: Open Banking APIs */}
+            <a
+              href="/platform/apis"
+              className="group p-8 rounded-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 hover:border-blue-500/50 hover:from-blue-500/20 hover:to-blue-500/10 transition-all duration-300 flex flex-col"
+            >
+              <div className="mb-4 w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                Open Banking APIs
+              </h3>
+              <p className="text-sm text-slate-400 flex-grow mb-4">
+                Connect financial institutions through one secure API layer.
+              </p>
+              <span className="text-sm text-blue-400 font-medium group-hover:text-blue-300 transition-colors">
+                Explore →
+              </span>
+            </a>
+
+            {/* Card 2: Consent & Privacy */}
+            <a
+              href="/platform/consent"
+              className="group p-8 rounded-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 hover:border-blue-500/50 hover:from-blue-500/20 hover:to-blue-500/10 transition-all duration-300 flex flex-col"
+            >
+              <div className="mb-4 w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                Consent & Privacy
+              </h3>
+              <p className="text-sm text-slate-400 flex-grow mb-4">
+                Give customers control over how their financial data is accessed.
+              </p>
+              <span className="text-sm text-blue-400 font-medium group-hover:text-blue-300 transition-colors">
+                Explore →
+              </span>
+            </a>
+
+            {/* Card 3: Security */}
+            <a
+              href="/platform/security"
+              className="group p-8 rounded-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 hover:border-blue-500/50 hover:from-blue-500/20 hover:to-blue-500/10 transition-all duration-300 flex flex-col"
+            >
+              <div className="mb-4 w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m7.538-4a2.001 2.001 0 00-2.592.344l-.814.806a2 2 0 01-2.864 0l-.814-.806a2.001 2.001 0 00-2.592-.344m0 0A9.974 9.974 0 0012 2.25c4.478 0 8.268 2.943 9.542 7.9" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                Security
+              </h3>
+              <p className="text-sm text-slate-400 flex-grow mb-4">
+                Banking-grade security for financial data and API connectivity.
+              </p>
+              <span className="text-sm text-blue-400 font-medium group-hover:text-blue-300 transition-colors">
+                Explore →
+              </span>
+            </a>
+
+            {/* Card 4: AI Intelligence */}
+            <a
+              href="/platform/intelligence"
+              className="group p-8 rounded-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 hover:border-blue-500/50 hover:from-blue-500/20 hover:to-blue-500/10 transition-all duration-300 flex flex-col"
+            >
+              <div className="mb-4 w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                AI Intelligence
+              </h3>
+              <p className="text-sm text-slate-400 flex-grow mb-4">
+                Turn financial data into explainable financial intelligence.
+              </p>
+              <span className="text-sm text-blue-400 font-medium group-hover:text-blue-300 transition-colors">
+                Explore →
+              </span>
+            </a>
+
+            {/* Card 5: Fraud & Risk */}
+            <a
+              href="/platform/risk"
+              className="group p-8 rounded-xl bg-gradient-to-br from-white/10 to-white/5 border border-white/10 hover:border-blue-500/50 hover:from-blue-500/20 hover:to-blue-500/10 transition-all duration-300 flex flex-col"
+            >
+              <div className="mb-4 w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 9v2m0 4v2m0 4v2M6.228 6.228a9 9 0 010 12.728M4.118 4.118a12 12 0 010 16.97m16.97-16.97a12 12 0 010 16.97m-2.11-2.11a9 9 0 010-12.728" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                Fraud & Risk
+              </h3>
+              <p className="text-sm text-slate-400 flex-grow mb-4">
+                Identify suspicious patterns and financial risk in real-time.
+              </p>
+              <span className="text-sm text-blue-400 font-medium group-hover:text-blue-300 transition-colors">
+                Explore →
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* ═══ STATS SECTION ═══ */}
       <section className="py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
         <div className="max-w-7xl mx-auto px-6">
